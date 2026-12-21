@@ -3,6 +3,11 @@
 RoastTrade is a Flutter coffee storefront that stores accounts, products,
 favorites, carts, and orders in a local SQLite database.
 
+Nur Nabila Ridha Islami as Backend
+Mayang Dwi Virgina as Frontend
+Nanda Putri Aulia as Database
+Abizar Gifari as UI/UX Design
+
 ## Run the application
 
 Install the Flutter dependencies, then run the app on Android, iOS, Windows,
